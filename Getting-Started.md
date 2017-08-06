@@ -1,9 +1,14 @@
-Welcome to Transkripshun
+Installing this program requires your system have a few dependencies:
 
-For those of you who don't know, the name comes from the stenotype convention for the "tran" and "skripshun" chords. You can access the [Open Steno Project](http://www.openstenoproject.org/) by following the link.
+* [Python3](https://www.python.org/)
+* [Pyglet](https://bitbucket.org/pyglet/pyglet/wiki/Home)
+* [AVbin](https://avbin.github.io/AVbin/Home/Home.html)
+and
+* [xautomation](https://www.hoopajoo.net/projects/xautomation.html)(For Linux systems)
+* [pyHook](https://pypi.python.org/pypi/pyHook)(For Windows users)
 
-This project aims to be fully-steno-compatible. I don't plan for it to ever become fully steno dependent but not making any promises. The software utilizes the function keys atop the keyboard. The reasoning for this is simple: These are about the only keys stenography doesn't use. So, you'll have to assign keyboard shortcuts in your dictionary.
+Windows users will have to rewrite code which references pyxHook for Linux to the pyHook library for Windows. Linux users should be able to get everything they need from their repositories.
 
-This software is compatible with Windows (with minor modifications) and Linux. I haven't tried it on Mac OSX. However, if you have experience with that particular system, please feel free to submit modifications to the code as you see fit.
+Once you have these libraries on your system, you're ready to begin using the software. There's one final step for those running Linux: You need to mark the index.py file as executable so your system will know it's a program and not a text file.
 
-Thanks and happy transcribing.
+Running is quite simple afterwards. You right-click the file you want to transcribe, indicate you wish to use another program, and then choose another application. You should be given a dialog where you can browse for index.py.
